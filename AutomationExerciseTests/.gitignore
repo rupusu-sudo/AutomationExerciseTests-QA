@@ -1,0 +1,10 @@
+bin/
+obj/
+*.user
+*.suo
+*.vs/
+.vs/
+*.DotSettings.user
+TestResults/
+failure_*.png
+failure_*.html

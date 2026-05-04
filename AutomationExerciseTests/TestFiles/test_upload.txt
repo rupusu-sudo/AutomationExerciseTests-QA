@@ -1,0 +1,2 @@
+Fisier de test pentru upload in formularul Contact Us.
+Creat automat pentru testele de automatizare.
