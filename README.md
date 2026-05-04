@@ -200,15 +200,6 @@ $env:PWDEBUG=1; dotnet test
 
 ---
 
-## 🤝 Contribuție
-
-Contribuțiile sunt binevenite! Dacă dorești să îmbunătățești suita de teste:
-1. Fă un **Fork** proiectului.
-2. Creează un **Feature Branch** (`git checkout -b feature/AmazingFeature`).
-3. Dă un **Commit** modificărilor tale (`git commit -m 'Add AmazingFeature'`).
-4. **Push** către Branch (`git push origin feature/AmazingFeature`).
-5. Deschide un **Pull Request**.
-
 
 <div align="center">
 Designed with ❤️ for Quality Assurance
