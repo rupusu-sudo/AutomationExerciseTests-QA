@@ -7,7 +7,7 @@
 [![.NET 8](https://img.shields.io/badge/.NET-8.0-512bd4?style=for-the-badge&logo=dotnet)](https://dotnet.microsoft.com/download/dotnet/8.0)
 [![Playwright](https://img.shields.io/badge/Playwright-Automation-2EAD33?style=for-the-badge&logo=playwright)](https://playwright.dev/dotnet/)
 [![NUnit](https://img.shields.io/badge/NUnit-Testing-C21324?style=for-the-badge&logo=nunit)](https://nunit.org/)
-[![QA Skill](https://img.shields.io/badge/Skill-Manual%20%2B%20Automation-orange?style=for-the-badge)](https://github.com/ruppz/AutomationExerciseTests)
+[![QA Skill](https://img.shields.io/badge/Skill-Manual%20%2B%20Automation-orange?style=for-the-badge)](https://github.com/rupusu-sudo/AutomationExerciseTests-QA)
 
 **O abordare hibridă (Manual + Automatizat) pentru testarea platformei [automationexercise.com](https://automationexercise.com/). Acest proiect demonstrează competențe în scrierea de scenarii de test, identificarea bug-urilor și implementarea soluțiilor de automatizare scalabile.**
 
@@ -104,7 +104,7 @@ graph TD
 
 1. **Clonarea proiectului:**
    ```bash
-   git clone https://github.com/vostru-repo/AutomationExerciseTests.git
+   git clone https://github.com/rupusu-sudo/AutomationExerciseTests-QA.git
    cd AutomationExerciseTests
    ```
 
